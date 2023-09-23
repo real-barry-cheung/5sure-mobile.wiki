@@ -23,7 +23,7 @@ Read our [executive summary](https://docs.google.com/document/d/1KOHwSgYOxq138ps
 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses | 6Hats Result
 --- | --- | --- | --- | --- | ---
-Barry | UI/UX, Front-end, Interviewing | Irreverent, analytical |  Back-end, project deployment | Easily overwhelmed, inconsistent | Blue Hat
+Barry | UI/UX, Front-end, Interviewing | Irreverent, analytical |  Back-end, project deployment | Consistent Deployment | Blue Hat
 Erick | Data analysis, Kubernetes, GCP, JavaScript, Docker | Silly, enjoy having a good time | UI/UX | Responsiveness | Red Hat
 Ananya | Management, Interviewing and User Testing, Python | Disciplined, Fun and Respectful | ReactJS | Design | Green Hat
 Britney | UI/UX, Management & Communication, Design & Manufacturing | Team Player, Problem Solver, Go with the Flow | Overall Technical Experience, Project Management | Limited Project Experience | Red Hat
